@@ -55,10 +55,14 @@ jobs:
             -H "Content-Type: application/json" \
             --data-binary @company_data.json
 
-          FINAL=$(curl -s \
-            "https://api.peviitor.ro/v1/firme/company/?cif=${CIF}" | jq '.total')
-
-          echo "${BRAND} count after upsert: $FINAL"
+          FINAL=0
+          for attempt in 1 2 3 4 5 6 7 8 9 10; do
+            FINAL=$(curl -s \
+              "https://api.peviitor.ro/v1/firme/company/?cif=${CIF}" | jq -r '.total // 0')
+            echo "Attempt ${attempt}: ${BRAND} count after upsert = ${FINAL}"
+            [ "$FINAL" -ge "1" ] && break
+            sleep 3
+          done
 
           if [ "$FINAL" -ge "1" ]; then
             echo "✅ SUCCESS: ${BRAND} is in company core"
