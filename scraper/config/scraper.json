@@ -1,0 +1,9 @@
+{
+  "apiBase": "https://teciem.wd107.myworkdayjobs.com",
+  "tenant": "teciem",
+  "site": "Teciem",
+  "locationId": "53e66ad37f301000c5698a852ed90000",
+  "locationName": "TCMi - Bucharest",
+  "defaultLocation": "București",
+  "pageSize": 20
+}

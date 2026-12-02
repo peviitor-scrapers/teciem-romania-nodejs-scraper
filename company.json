@@ -1,0 +1,67 @@
+{
+  "validatedAt": "2026-12-02T11:54:44.728Z",
+  "source": "ANAF",
+  "brand": "TECIEM",
+  "anaf": {
+    "cui": 19208747,
+    "name": "FINASTRA ROMANIA S.R.L.",
+    "address": "MUNICIPIUL BUCUREŞTI, SECTOR 6, ȘOS ORHIDEELOR, NR.15A, ORHIDEEA TOWERS, ET.2,3 SI 4",
+    "registrationNumber": "J2006018662409",
+    "phone": "0213166292",
+    "fax": "",
+    "postalCode": "",
+    "caenCode": "6210",
+    "iban": "",
+    "registrationState": "TRANSFER(SOSIRE) din data 04.11.2008",
+    "registrationDate": "2006-11-17",
+    "fiscalAuthority": "Direcţia Generală a Finanţelor Publice Municipiul Bucureşti",
+    "ownershipForm": "PROPR.PRIVATA-CAPITAL PRIVAT STRAIN",
+    "organizationForm": "PERSOANA JURIDICA",
+    "legalForm": "SOCIETATE COMERCIALĂ CU RĂSPUNDERE LIMITATĂ",
+    "vatRegistered": true,
+    "vatPeriods": [
+      {
+        "start": "2006-11-20",
+        "end": null,
+        "yearStart": "",
+        "message": ""
+      }
+    ],
+    "cashBasisVat": false,
+    "cashBasisVatStart": null,
+    "cashBasisVatEnd": null,
+    "inactive": false,
+    "inactiveSince": null,
+    "reactivatedSince": null,
+    "splitVat": false,
+    "eFacturaRegistered": false,
+    "headquartersAddress": {
+      "street": "Şos. Orhideelor",
+      "number": "15A",
+      "locality": "Sector 6 Mun. Bucureşti",
+      "county": "MUNICIPIUL BUCUREŞTI",
+      "country": "",
+      "postalCode": ""
+    },
+    "fiscalAddress": {
+      "street": "",
+      "number": "",
+      "locality": "",
+      "county": "",
+      "country": "",
+      "postalCode": ""
+    },
+    "administrators": [],
+    "authorizedCaenCodes": [],
+    "onrcStatus": 0,
+    "onrcStatusLabel": "Funcțiune"
+  },
+  "peviitor": null,
+  "summary": {
+    "company": "FINASTRA ROMANIA S.R.L.",
+    "cif": "19208747",
+    "active": true,
+    "inactiveSince": null,
+    "address": "MUNICIPIUL BUCUREŞTI, SECTOR 6, ȘOS ORHIDEELOR, NR.15A, ORHIDEEA TOWERS, ET.2,3 SI 4"
+  }
+}
