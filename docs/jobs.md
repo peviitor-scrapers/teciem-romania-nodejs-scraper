@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 6, ȘOS ORHIDEELOR, NR.15A, ORHIDEEA TOWERS, ET.2,3 SI 4 |
 | Website | [https://teciem.com](https://teciem.com) |
 | Careers | [https://teciem.wd107.myworkdayjobs.com/Teciem](https://teciem.wd107.myworkdayjobs.com/Teciem) |
-| Last Scraped | 2026-12-04 |
+| Last Scraped | 2026-12-05 |
 
 ## Current Job Listings (47)
 
-_Generated: 2026-12-04T06:42:31.971Z_
+_Generated: 2026-12-05T15:29:32.515Z_
 
 ### Internal Audit Manager
 
