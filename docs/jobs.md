@@ -10,11 +10,19 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 6, ȘOS ORHIDEELOR, NR.15A, ORHIDEEA TOWERS, ET.2,3 SI 4 |
 | Website | [https://teciem.com](https://teciem.com) |
 | Careers | [https://teciem.wd107.myworkdayjobs.com/Teciem](https://teciem.wd107.myworkdayjobs.com/Teciem) |
-| Last Scraped | 2026-12-07 |
+| Last Scraped | 2026-12-08 |
 
-## Current Job Listings (47)
+## Current Job Listings (48)
 
-_Generated: 2026-12-07T19:02:28.195Z_
+_Generated: 2026-12-08T18:04:36.533Z_
+
+### Systems Engineer Expert
+
+- **URL:** [https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bengaluru/Systems-Engineer-Expert_REQ0826_0037398](https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bengaluru/Systems-Engineer-Expert_REQ0826_0037398)
+- **Work Mode:** hybrid
+- **Location:** București
+- **Tags:** python, azure, cloud, kubernetes, terraform, ci/cd, devops, automation, grafana
+- **Status:** scraped
 
 ### Internal Audit Manager
 
