@@ -10,11 +10,18 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 6, ȘOS ORHIDEELOR, NR.15A, ORHIDEEA TOWERS, ET.2,3 SI 4 |
 | Website | [https://teciem.com](https://teciem.com) |
 | Careers | [https://teciem.wd107.myworkdayjobs.com/Teciem](https://teciem.wd107.myworkdayjobs.com/Teciem) |
-| Last Scraped | 2026-12-10 |
+| Last Scraped | 2026-12-11 |
 
 ## Current Job Listings (48)
 
-_Generated: 2026-12-10T22:23:43.514Z_
+_Generated: 2026-12-11T23:15:26.802Z_
+
+### Software pricing specialist
+
+- **URL:** [https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Software-pricing-specialist_REQ0426_0037027](https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Software-pricing-specialist_REQ0426_0037027)
+- **Location:** București
+- **Tags:** automation
+- **Status:** scraped
 
 ### Systems Engineer Expert
 
@@ -274,13 +281,6 @@ _Generated: 2026-12-10T22:23:43.514Z_
 - **Work Mode:** hybrid
 - **Location:** București
 - **Tags:** servicenow
-- **Status:** scraped
-
-### Software pricing specialist
-
-- **URL:** [https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Software-pricing-specialist_REQ0426_0037027](https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Software-pricing-specialist_REQ0426_0037027)
-- **Location:** București
-- **Tags:** automation
 - **Status:** scraped
 
 ### Senior DevOps Platform Engineer
