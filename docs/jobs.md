@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 6, ȘOS ORHIDEELOR, NR.15A, ORHIDEEA TOWERS, ET.2,3 SI 4 |
 | Website | [https://teciem.com](https://teciem.com) |
 | Careers | [https://teciem.wd107.myworkdayjobs.com/Teciem](https://teciem.wd107.myworkdayjobs.com/Teciem) |
-| Last Scraped | 2026-12-13 |
+| Last Scraped | 2026-12-15 |
 
-## Current Job Listings (48)
+## Current Job Listings (47)
 
-_Generated: 2026-12-13T21:18:45.700Z_
+_Generated: 2026-12-15T01:22:03.516Z_
 
 ### Software pricing specialist
 
@@ -191,13 +191,6 @@ _Generated: 2026-12-13T21:18:45.700Z_
 - **URL:** [https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Senior-Toolkit-Consultant--Sophis_REQ0926_0037446](https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Senior-Toolkit-Consultant--Sophis_REQ0926_0037446)
 - **Location:** București
 - **Tags:** c++, c\#, git, sql, oracle, mongodb, ai
-- **Status:** scraped
-
-### Data Security Engineer
-
-- **URL:** [https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Data-Securiry-Engineer_REQ0826_0037390-1](https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Data-Securiry-Engineer_REQ0826_0037390-1)
-- **Location:** București
-- **Tags:** python, cloud, sql, postgresql, mysql, mongodb, nosql, ai
 - **Status:** scraped
 
 ### Technical Consultant, Sophis
