@@ -14,7 +14,14 @@
 
 ## Current Job Listings (47)
 
-_Generated: 2026-12-16T02:11:35.797Z_
+_Generated: 2026-12-16T17:00:51.917Z_
+
+### Senior Digital Marketing Specialist
+
+- **URL:** [https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Digital-Marketing_REQ0626_0037668](https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Digital-Marketing_REQ0626_0037668)
+- **Location:** București
+- **Tags:** salesforce, ai
+- **Status:** scraped
 
 ### Senior Software Engineer
 
@@ -81,13 +88,6 @@ _Generated: 2026-12-16T02:11:35.797Z_
 
 - **URL:** [https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Senior-Business-Consultant--Sophis_REQ0926_0037440](https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Senior-Business-Consultant--Sophis_REQ0926_0037440)
 - **Location:** București
-- **Status:** scraped
-
-### Marketing Web Dev, SEO
-
-- **URL:** [https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Marketing-Web-Dev--SEO_REQ1126_0037523](https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Marketing-Web-Dev--SEO_REQ1126_0037523)
-- **Location:** București
-- **Tags:** javascript, react, ai, qa
 - **Status:** scraped
 
 ### Summit Director, Technical Consulting
