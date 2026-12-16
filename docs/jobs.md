@@ -10,11 +10,18 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 6, ȘOS ORHIDEELOR, NR.15A, ORHIDEEA TOWERS, ET.2,3 SI 4 |
 | Website | [https://teciem.com](https://teciem.com) |
 | Careers | [https://teciem.wd107.myworkdayjobs.com/Teciem](https://teciem.wd107.myworkdayjobs.com/Teciem) |
-| Last Scraped | 2026-12-15 |
+| Last Scraped | 2026-12-16 |
 
 ## Current Job Listings (47)
 
-_Generated: 2026-12-15T01:22:03.516Z_
+_Generated: 2026-12-16T02:11:35.797Z_
+
+### Senior Software Engineer
+
+- **URL:** [https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Senior-Software-Engineer_REQ0526_0037232](https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Senior-Software-Engineer_REQ0526_0037232)
+- **Location:** București
+- **Tags:** java, c++, agile, scrum, qa
+- **Status:** scraped
 
 ### Software pricing specialist
 
@@ -178,12 +185,6 @@ _Generated: 2026-12-15T01:22:03.516Z_
 - **URL:** [https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Associate-Engineering-Support-Advisor_REQ1026_0037504](https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Associate-Engineering-Support-Advisor_REQ1026_0037504)
 - **Location:** București
 - **Tags:** c++, c\#, sql, oracle
-- **Status:** scraped
-
-### Functional Lead, Sophis PS CoE
-
-- **URL:** [https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Functional-Lead--Sophis-PS-CoE_REQ0926_0037447](https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Functional-Lead--Sophis-PS-CoE_REQ0926_0037447)
-- **Location:** București
 - **Status:** scraped
 
 ### Senior Toolkit Consultant, Sophis
