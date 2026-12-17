@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 6, ȘOS ORHIDEELOR, NR.15A, ORHIDEEA TOWERS, ET.2,3 SI 4 |
 | Website | [https://teciem.com](https://teciem.com) |
 | Careers | [https://teciem.wd107.myworkdayjobs.com/Teciem](https://teciem.wd107.myworkdayjobs.com/Teciem) |
-| Last Scraped | 2026-12-16 |
+| Last Scraped | 2026-12-17 |
 
-## Current Job Listings (47)
+## Current Job Listings (46)
 
-_Generated: 2026-12-16T17:00:51.917Z_
+_Generated: 2026-12-17T12:49:49.675Z_
 
 ### Senior Digital Marketing Specialist
 
@@ -28,13 +28,6 @@ _Generated: 2026-12-16T17:00:51.917Z_
 - **URL:** [https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Senior-Software-Engineer_REQ0526_0037232](https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Senior-Software-Engineer_REQ0526_0037232)
 - **Location:** București
 - **Tags:** java, c++, agile, scrum, qa
-- **Status:** scraped
-
-### Software pricing specialist
-
-- **URL:** [https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Software-pricing-specialist_REQ0426_0037027](https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Software-pricing-specialist_REQ0426_0037027)
-- **Location:** București
-- **Tags:** automation
 - **Status:** scraped
 
 ### Systems Engineer Expert
