@@ -10,11 +10,23 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 6, ȘOS ORHIDEELOR, NR.15A, ORHIDEEA TOWERS, ET.2,3 SI 4 |
 | Website | [https://teciem.com](https://teciem.com) |
 | Careers | [https://teciem.wd107.myworkdayjobs.com/Teciem](https://teciem.wd107.myworkdayjobs.com/Teciem) |
-| Last Scraped | 2026-12-17 |
+| Last Scraped | 2026-12-18 |
 
-## Current Job Listings (46)
+## Current Job Listings (44)
 
-_Generated: 2026-12-17T12:49:49.675Z_
+_Generated: 2026-12-18T12:28:09.513Z_
+
+### Business Consultant, Sophis
+
+- **URL:** [https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Senior-Business-Consultant--Sophis_REQ0926_0037442](https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Senior-Business-Consultant--Sophis_REQ0926_0037442)
+- **Location:** București
+- **Status:** scraped
+
+### Junior Business Consultant, Sophis
+
+- **URL:** [https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Senior-Business-Consultant--Sophis_REQ0926_0037440](https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Senior-Business-Consultant--Sophis_REQ0926_0037440)
+- **Location:** București
+- **Status:** scraped
 
 ### Senior Digital Marketing Specialist
 
@@ -45,13 +57,6 @@ _Generated: 2026-12-17T12:49:49.675Z_
 - **Tags:** ai
 - **Status:** scraped
 
-### Technical and Toolkit Lead, PS Sophis CoE
-
-- **URL:** [https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Technical-and-Toolkit-Lead--PS-Sophis--CoE_REQ0926_0037448](https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Technical-and-Toolkit-Lead--PS-Sophis--CoE_REQ0926_0037448)
-- **Location:** București
-- **Tags:** c++, cloud, devops, linux, sql, oracle, qa, automation
-- **Status:** scraped
-
 ### Toolkit Consultant, Sophis
 
 - **URL:** [https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Toolkit-Consultant--Sophis_REQ0926_0037445](https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Toolkit-Consultant--Sophis_REQ0926_0037445)
@@ -67,19 +72,7 @@ _Generated: 2026-12-17T12:49:49.675Z_
 
 ### Senior Business Consultant, Sophis
 
-- **URL:** [https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Senior-Business-Consultant--Sophis_REQ0926_0037442](https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Senior-Business-Consultant--Sophis_REQ0926_0037442)
-- **Location:** București
-- **Status:** scraped
-
-### Senior Business Consultant, Sophis
-
 - **URL:** [https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Senior-Business-Consultant--Sophis_REQ0926_0037441](https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Senior-Business-Consultant--Sophis_REQ0926_0037441)
-- **Location:** București
-- **Status:** scraped
-
-### Senior Business Consultant, Sophis
-
-- **URL:** [https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Senior-Business-Consultant--Sophis_REQ0926_0037440](https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Senior-Business-Consultant--Sophis_REQ0926_0037440)
 - **Location:** București
 - **Status:** scraped
 
@@ -165,12 +158,6 @@ _Generated: 2026-12-17T12:49:49.675Z_
 - **URL:** [https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Junior-Technical-Consultant--Kondor_REQ0526_0037361](https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Junior-Technical-Consultant--Kondor_REQ0526_0037361)
 - **Location:** București
 - **Tags:** python, kubernetes, linux, sql
-- **Status:** scraped
-
-### Business Consultant, Sophis
-
-- **URL:** [https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Business-Consultant--Sophis_REQ0926_0037439](https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Business-Consultant--Sophis_REQ0926_0037439)
-- **Location:** București
 - **Status:** scraped
 
 ### Associate Engineering Support Advisor
