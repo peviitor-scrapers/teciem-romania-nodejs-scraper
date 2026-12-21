@@ -10,11 +10,17 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 6, ȘOS ORHIDEELOR, NR.15A, ORHIDEEA TOWERS, ET.2,3 SI 4 |
 | Website | [https://teciem.com](https://teciem.com) |
 | Careers | [https://teciem.wd107.myworkdayjobs.com/Teciem](https://teciem.wd107.myworkdayjobs.com/Teciem) |
-| Last Scraped | 2026-12-20 |
+| Last Scraped | 2026-12-21 |
 
-## Current Job Listings (44)
+## Current Job Listings (45)
 
-_Generated: 2026-12-20T11:56:50.295Z_
+_Generated: 2026-12-21T14:54:09.239Z_
+
+### Payroll Specialist
+
+- **URL:** [https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Payroll-Specialist_REQ1126_0037548](https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/TCMi---Bucharest/Payroll-Specialist_REQ1126_0037548)
+- **Location:** București
+- **Status:** scraped
 
 ### Business Consultant, Sophis
 
