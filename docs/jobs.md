@@ -10,17 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 6, ȘOS ORHIDEELOR, NR.15A, ORHIDEEA TOWERS, ET.2,3 SI 4 |
 | Website | [https://teciem.com](https://teciem.com) |
 | Careers | [https://teciem.wd107.myworkdayjobs.com/Teciem](https://teciem.wd107.myworkdayjobs.com/Teciem) |
-| Last Scraped | 2026-12-22 |
+| Last Scraped | 2026-12-23 |
 
-## Current Job Listings (44)
+## Current Job Listings (42)
 
-_Generated: 2026-12-22T13:51:07.618Z_
-
-### Payroll Specialist
-
-- **URL:** [https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/Bucharest/Payroll-Specialist_REQ1126_0037548](https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/Bucharest/Payroll-Specialist_REQ1126_0037548)
-- **Location:** București
-- **Status:** scraped
+_Generated: 2026-12-23T13:33:12.925Z_
 
 ### Business Consultant, Sophis
 
@@ -122,13 +116,6 @@ _Generated: 2026-12-22T13:51:07.618Z_
 - **URL:** [https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/Bucharest/IT-Principal-Architect_REQ0826_0037403-1](https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/Bucharest/IT-Principal-Architect_REQ0826_0037403-1)
 - **Location:** București
 - **Tags:** aws, azure, cloud
-- **Status:** scraped
-
-### Payroll Analyst
-
-- **URL:** [https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/Bucharest/Payroll-Analyst_REQ0826_0037392](https://teciem.wd107.myworkdayjobs.com/en-US/Teciem/job/Bucharest/Payroll-Analyst_REQ0826_0037392)
-- **Location:** București
-- **Tags:** automation
 - **Status:** scraped
 
 ### Associate Business Consultant, FO Kondor
