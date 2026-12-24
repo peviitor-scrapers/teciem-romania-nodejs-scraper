@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 6, ȘOS ORHIDEELOR, NR.15A, ORHIDEEA TOWERS, ET.2,3 SI 4 |
 | Website | [https://teciem.com](https://teciem.com) |
 | Careers | [https://teciem.wd107.myworkdayjobs.com/Teciem](https://teciem.wd107.myworkdayjobs.com/Teciem) |
-| Last Scraped | 2026-12-23 |
+| Last Scraped | 2026-12-24 |
 
 ## Current Job Listings (42)
 
-_Generated: 2026-12-23T13:33:12.925Z_
+_Generated: 2026-12-24T13:40:01.856Z_
 
 ### Business Consultant, Sophis
 
